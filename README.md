@@ -1,5 +1,6 @@
-# darshanmanish25-lab-virtual-work-task-No-2
-Number guess game#include <iostream>
+
+//Number guess game
+#include <iostream>
 #include <random>
 #include <limits>
 
@@ -71,4 +72,3 @@ int main() {
     std::cout << "Thanks for playing! Goodbye.\n";
     return 0;
 }
-
